@@ -126,30 +126,5 @@ LIKE или CLR — знать ограничения)
 - [ ] Commit message: `add roadmap`
 - [ ] Проверить, что файл отображается на главной
 
-## 2026-11-21: прочитал про зарплаты Middle — понял, зачем всё это. Слёзы. Запомнить это чувство
 
-
-
-Вариант 2: Отдельный файл на каждую тему (рекомендую)
-
-text
-data-engineering-journey/
-├── README.md              ← шапка + оглавление (ссылки на файлы)
-├── sql/
-│   ├── module-1-basics.md
-│   ├── module-2-group-by.md
-│   └── ...
-├── python/
-│   ├── module-1-strings.md
-│   └── ...
-├── linux/
-│   └── bash-basics.md
-└── docker/
-    └── docker-basics.md
-Плюс: каждый модуль — отдельный файл, легко открыть, легко коммитить по одному. В README.md делаешь оглавление со ссылками:
-
-markdown
-## Оглавление
-- [SQL: Модуль 1 — основы](sql/module-1-basics.md)
-- [Python: Модуль 1 — строки](python/module-1-strings.md)
 

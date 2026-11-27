@@ -135,8 +135,6 @@ LIKE или CLR — знать ограничения)
 - [ ] Пайплайн логов ОФД: Python-парсер → S3/локально → Airflow DAG → PostgreSQL/ClickHouse → дашборд
 
 
-
-## Журнал (что не сделано)
 ## TODO на 2026-11-22 (GitHub)
 - [ ] Создать репозиторий `data-engineering-journey` на GitHub (Public, без README/.gitignore)
 - [ ] Загрузить README.md через «uploading an existing file»

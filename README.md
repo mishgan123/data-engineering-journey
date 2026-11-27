@@ -1,5 +1,25 @@
 # Data Engineering Journey (цель: Middle)
 
+## Оглавление
+- Профиль
+- Вектор
+- Этап 1. Python
+- Этап 2. Git и GitHub
+- Этап 3. SQL
+- Этап 3.5. Программирование в БД и оптимизация
+- Этап 3.6. Функции SQL
+- Этап 3.7. Elasticsearch
+- Этап 4. Linux
+- Этап 5. Docker
+- Этап 6. Airflow
+- Этап 7. Хранилища
+- Этап 8. Spark и Kafka
+- Этап 9. AI-инфраструктура и MLOps
+- Этап 10. AI-ассистенты
+- Сквозной проект
+- Журнал
+
+
 ## Профиль
 - Опыт: 5 лет в IT (техподдержка ОФД: Linux, grep, логи, Elastic, базовый SQL).
 - Темп: 8–14 ч/неделю.
@@ -29,14 +49,19 @@
 - [ ] Pull Request на GitHub
 
 ## Этап 3. SQL уровня разработчика (полигон: MS SQL Enterprise + PostgreSQL)
-- [ ] Каждую задачу решаю на двух диалектах, различия фиксирую прямо в конспекте темы (не в отдельном файле) 
-- [ ] MS SQL: различия синтаксиса (TOP, ISNULL, PIVOT, даты) — вести отдельный файл
+- [ ] Полигон: MS SQL Enterprise (основной) + PostgreSQL (сравнение диалектов)
+- [ ] Клиент: SSMS / Azure Data Studio (для MS SQL) + DBeaver (для обоих)
+- [ ] Каждую задачу решаю на двух диалектах, различия фиксирую прямо в конспекте темы
 - [ ] PostgreSQL + DBeaver, демо-база «Авиаперевозки»
 - [ ] Модуль 1: реляционная модель, SELECT, WHERE, ORDER BY, LIMIT
 - [ ] Модуль 2: GROUP BY, HAVING, агрегаты
 - [ ] Модуль 3: JOIN (INNER/LEFT/RIGHT/FULL), подзапросы
-- [ ] Полигон: MS SQL Enterprise (основной) + PostgreSQL (сравнение диалектов)
-- [ ] Клиент: SSMS / Azure Data Studio (для MS SQL) + DBeaver (для обоих)
+- [ ] Модуль 4: CTE (WITH), рекурсивные CTE
+- [ ] Модуль 5: оконные функции (ROW_NUMBER, RANK, LAG/LEAD, фреймы)
+- [ ] Модуль 6: проектирование БД, типы, JSONB, транзакции
+- [ ] Модуль 7: индексы (B-Tree, GIN, INCLUDE), EXPLAIN ANALYZE
+- [ ] Практика: 5 задач по чекам (базовые выборки)
+      
 ## Этап 3.5. Программирование в БД и оптимизация (MS SQL-фокус)
 - [ ] Переменные (DECLARE @x)
 - [ ] Табличные переменные (DECLARE @t TABLE) — и почему у них нет статистики
@@ -44,9 +69,6 @@
 - [ ] CTE vs temp table: когда материализуется, когда нет
 - [ ] Execution Plan: чтение плана, статистика, почему запрос медленный
 
-- [ ] Условные: CASE, COALESCE, NULLIF, ISNULL (MS SQL)
-- [ ] Различия PG vs MS SQL — вести файл `sql/functions-differences.md`
-- [ ] Модуль 4: CTE (WITH), рекурсивные CTE
 ## Этап 3.6. Функции SQL (PostgreSQL + MS SQL)
 - [ ] Текстовые: LENGTH/LEN, UPPER/LOWER, TRIM/LTRIM/RTRIM, SUBSTRING, REPLACE, CONCAT
 - [ ] Строковые: POSITION/CHARINDEX, LEFT/RIGHT, LPAD/RPAD, STRING_AGG/STRING_SPLIT
@@ -54,9 +76,6 @@
 - [ ] Приведение типов: CAST, CONVERT, TRY_CAST/TRY_CONVERT
 - [ ] Регулярные выражения: PostgreSQL (~, ~*, REGEXP_REPLACE, REGEXP_MATCHES), MS SQL (ограниченно, через 
 LIKE или CLR — знать ограничения)
-- [ ] Модуль 5: оконные функции (ROW_NUMBER, RANK, LAG/LEAD, фреймы)
-- [ ] Модуль 6: проектирование БД, типы, JSONB, транзакции
-- [ ] Модуль 7: индексы (B-Tree, GIN, INCLUDE), EXPLAIN ANALYZE
 - [ ] Практика: 5 задач по чекам (базовые выборки)
 
 ## Этап 3.7. Elasticsearch (профессиональный уровень)

@@ -42,7 +42,7 @@
 
 ## Этап 2. Git и GitHub (не начат)
 - [ ] Установлен Git, настроен user.name / user.email
-- [ ] Создан репозиторий \data-engineering-journey``
+- [x] Создан репозиторий \data-engineering-journey``
 - [ ] `.gitignore` (venv, *.log, .env, __pycache__)
 - [ ] Первый коммит + push на GitHub
 - [ ] Ветка + merge (локально)

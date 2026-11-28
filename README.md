@@ -41,10 +41,10 @@
 - [ ] Мини-проект: парсер логов ОФД (Python + CLI + тесты)
 
 ## Этап 2. Git и GitHub (не начат)
-- [ ] Установлен Git, настроен user.name / user.email
+- [x] Установлен Git, настроен user.name / user.email
 - [x] Создан репозиторий \data-engineering-journey``
 - [ ] `.gitignore` (venv, *.log, .env, __pycache__)
-- [ ] Первый коммит + push на GitHub
+- [x] Первый коммит + push на GitHub
 - [ ] Ветка + merge (локально)
 - [ ] Pull Request на GitHub
 

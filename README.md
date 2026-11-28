@@ -136,10 +136,10 @@ LIKE или CLR — знать ограничения)
 
 
 ## TODO на 2026-11-22 (GitHub)
-- [ ] Создать репозиторий `data-engineering-journey` на GitHub (Public, без README/.gitignore)
-- [ ] Загрузить README.md через «uploading an existing file»
-- [ ] Commit message: `add roadmap`
-- [ ] Проверить, что файл отображается на главной
+- [x] Создать репозиторий `data-engineering-journey` на GitHub (Public, без README/.gitignore)
+- [x] Загрузить README.md через «uploading an existing file»
+- [x] Commit message: `add roadmap`
+- [x] Проверить, что файл отображается на главной
 
 
 

@@ -43,7 +43,7 @@
 ## Этап 2. Git и GitHub (не начат)
 - [x] Установлен Git, настроен user.name / user.email
 - [x] Создан репозиторий \data-engineering-journey``
-- [ ] `.gitignore` (venv, *.log, .env, __pycache__)
+- [x] `.gitignore` (venv, *.log, .env, __pycache__)
 - [x] Первый коммит + push на GitHub
 - [ ] Ветка + merge (локально)
 - [ ] Pull Request на GitHub
@@ -141,5 +141,21 @@ LIKE или CLR — знать ограничения)
 - [x] Commit message: `add roadmap`
 - [x] Проверить, что файл отображается на главной
 
+## 🛠️ Шпаргалка по Git (как сохранить работу)
+**1. Я изменил файлы в VS Code и хочу отправить их на GitHub:**
 
+```bash
+git add .
+git commit -m "краткое описание"
+git push
+```
+**2. Я изменил файлы на сайте GitHub и хочу забрать их в VS Code:**
 
+```bash
+git pull
+```
+**3. Как проверить, что я изменил (но еще не сохранил):**
+
+```bash
+git status
+```
